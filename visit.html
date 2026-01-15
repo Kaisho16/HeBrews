@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Us - He-Brews Coffee Co.</title>
+
+    <!-- Scripts & Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        coffee: { light: '#D7CCC8', DEFAULT: '#5D4037', dark: '#3E2723' },
+                        cream: { DEFAULT: '#F5F5DC', soft: '#FAF9F6' },
+                        leaf: { DEFAULT: '#4E7048', dark: '#2E472B' }
+                    },
+                    fontFamily: { sans: ['Lato', 'sans-serif'], display: ['Poppins', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans antialiased bg-cream-soft text-coffee-dark">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-cream/95 backdrop-blur-sm py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html"
+                class="font-display font-bold text-2xl tracking-tighter text-coffee-dark flex items-center gap-2 btn-animate">
+                <i data-lucide="coffee" class="text-leaf"></i> HE-BREWS
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-10">
+                <a href="index.html" class="nav-link text-coffee font-medium">Home</a>
+                <a href="menu.html" class="nav-link text-coffee font-medium">Menu</a>
+                <a href="visit.html" class="nav-link text-leaf font-bold">Visit Us</a>
+                <a href="menu.html"
+                    class="bg-leaf hover:bg-leaf-dark text-white px-6 py-2 rounded-full font-bold transition-all btn-animate shadow-md">
+                    View Menu
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden text-coffee-dark p-2 btn-animate focus:outline-none">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Container -->
+        <div id="mobile-menu"
+            class="hidden absolute top-full left-0 w-full bg-white shadow-2xl border-t border-gray-100 flex flex-col p-6 space-y-4 md:hidden">
+            <a href="index.html" class="text-xl font-bold text-coffee-dark border-b border-gray-50 pb-2">Home</a>
+            <a href="menu.html" class="text-xl font-bold text-coffee-dark border-b border-gray-50 pb-2">Our Menu</a>
+            <a href="visit.html" class="text-xl font-bold text-leaf border-b border-gray-50 pb-2">Location</a>
+            <a href="menu.html" class="bg-leaf text-white text-center py-4 rounded-xl font-bold btn-animate">Explore
+                Menu</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-28 pb-12 md:pt-36 md:pb-20">
+        <div class="container mx-auto px-6 text-center reveal">
+            <h4 class="text-leaf font-bold tracking-[0.3em] uppercase text-xs md:text-sm mb-3">Find Us</h4>
+            <h1 class="font-display text-4xl md:text-5xl font-bold text-coffee-dark mb-4">Our Location</h1>
+            <p class="text-gray-500 max-w-xl mx-auto text-sm md:text-base leading-relaxed">
+                Visit our sanctuary in Quezon City. We offer our full signature menu and free high-speed Wi-Fi.
+            </p>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="pb-20 md:pb-28">
+        <div class="container mx-auto px-6">
+            <div class="max-w-lg mx-auto">
+                <!-- Single Location: Commonwealth -->
+                <div
+                    class="bg-white p-8 md:p-10 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-all duration-300 reveal text-center">
+                    <div
+                        class="w-16 h-16 bg-leaf/10 text-leaf rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="map-pin" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-coffee-dark mb-3">Commonwealth Branch</h3>
+                    <p class="text-gray-500 mb-8 text-base leading-relaxed">
+                        Commonwealth Avenue<br>
+                        Quezon City, Philippines
+                    </p>
+                    <div class="space-y-4 text-sm border-t border-gray-100 pt-8 max-w-xs mx-auto">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500">Mon - Fri</span>
+                            <span class="font-bold text-coffee-dark">6:00 AM - 8:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500">Sat - Sun</span>
+                            <span class="font-bold text-leaf">7:00 AM - 9:00 PM</span>
+                        </div>
+                    </div>
+                    <a href="#"
+                        class="mt-8 inline-block bg-leaf hover:bg-leaf-dark text-white px-10 py-3 rounded-full font-bold transition-colors btn-animate shadow-md">
+                        Get Directions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center reveal">
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-coffee-dark mb-6">Get in Touch</h2>
+                <p class="text-gray-500 mb-10 text-sm md:text-base leading-relaxed">
+                    Have questions? We'd love to hear from you. Reach out and our team will get back to you as soon as
+                    possible.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div class="bg-cream-soft p-6 rounded-2xl text-center">
+                        <i data-lucide="phone" class="w-8 h-8 text-leaf mx-auto mb-4"></i>
+                        <h4 class="font-bold text-coffee-dark mb-2">Phone</h4>
+                        <p class="text-gray-500 text-sm">4422056</p>
+                    </div>
+                    <div class="bg-cream-soft p-6 rounded-2xl text-center">
+                        <i data-lucide="mail" class="w-8 h-8 text-leaf mx-auto mb-4"></i>
+                        <h4 class="font-bold text-coffee-dark mb-2">Email</h4>
+                        <p class="text-gray-500 text-sm break-all">iykirasfoodies@gmail.com</p>
+                    </div>
+                    <div class="bg-cream-soft p-6 rounded-2xl text-center">
+                        <i data-lucide="instagram" class="w-8 h-8 text-leaf mx-auto mb-4"></i>
+                        <h4 class="font-bold text-coffee-dark mb-2">Social</h4>
+                        <p class="text-gray-500 text-sm">@hebrewscoffee</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-coffee-dark text-cream-soft py-16">
+        <div class="container mx-auto px-6 text-center">
+            <a href="index.html"
+                class="font-display font-bold text-3xl mb-8 inline-flex justify-center items-center gap-2">
+                <i data-lucide="coffee" class="text-leaf"></i> HE-BREWS
+            </a>
+            <div class="flex justify-center gap-8 mb-8 text-sm uppercase tracking-widest font-bold">
+                <a href="index.html" class="hover:text-leaf transition-colors">Home</a>
+                <a href="menu.html" class="hover:text-leaf transition-colors">Menu</a>
+                <a href="visit.html" class="hover:text-leaf transition-colors">Visit</a>
+            </div>
+            <p class="text-gray-500 text-xs">&copy; 2024 He-Brews Coffee Co. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

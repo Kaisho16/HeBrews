@@ -1,0 +1,114 @@
+/* Foundations */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FAF9F6;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* 1. Hero Background (Parallax for Desktop) */
+.hero-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('Home.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+@media (max-width: 768px) {
+    .hero-bg {
+        background-attachment: scroll;
+    }
+}
+
+/* 2. Tactile Button Feedback */
+.btn-animate {
+    transition: transform 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-animate:active {
+    transform: scale(0.94);
+}
+
+/* 3. Navigation Underline Effect */
+.nav-link {
+    position: relative;
+    padding-bottom: 2px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #4E7048;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* 4. Reveal Animation Utility */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.reveal-active {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* Hide horizontal scrollbar for mobile categories */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* 5. Menu Item Transitions */
+.menu-item {
+    transition: opacity 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 6. Mobile Touch Improvements */
+@media (max-width: 768px) {
+
+    /* Ensure minimum touch target size */
+    button,
+    a {
+        min-height: 44px;
+    }
+
+    /* Reduce animations on mobile for performance */
+    .reveal {
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    /* Safe area padding for notched devices */
+    body {
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
+    }
+}
+
+/* 7. Focus States for Accessibility */
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #4E7048;
+    outline-offset: 2px;
+}
+
+/* 8. Image Loading Placeholder */
+img {
+    background-color: #D7CCC8;
+}
